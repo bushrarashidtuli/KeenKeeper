@@ -5,10 +5,6 @@
 
 KeenKeeper is a friendship management application built with React. It helps users maintain meaningful relationships by organizing friends, tracking interactions, setting friendship goals, and monitoring when it's time to reconnect.
 
-## 🚀 Live Demo
-
-[Visit KeenKeeper](https://bushrarashidtuli.github.io/)
-
 ## ✨ Features
 
 - **Dashboard:** View total friends and friendship status summaries.
@@ -38,34 +34,6 @@ KeenKeeper is a friendship management application built with React. It helps use
 - HTML5
 - CSS3
 - Browser Local Storage
-
-## ⚙️ Installation & Setup
-
-Follow these steps to run the project locally.
-
-### 1. Clone the repository
-
-```bash
-git clone (https://github.com/bushrarashidtuli/KeenKeeper.git)
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd KeenKeeper
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Start the development server
-
-```bash
-npm run dev
-```
 
 Open the local URL displayed in your terminal to view the application.
 
