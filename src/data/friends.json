@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Johnson",
+    "picture": "https://i.pravatar.cc/150?img=47",
+    "email": "sarah@example.com",
+    "days_since_contact": 18,
+    "status": "overdue",
+    "tags": ["College", "Close Friend"],
+    "bio": "A close college friend who loves traveling and photography.",
+    "goal": "Catch up every week",
+    "next_due_date": "2026-12-10"
+  },
+  {
+    "id": 2,
+    "name": "Michael Chen",
+    "picture": "https://i.pravatar.cc/150?img=12",
+    "email": "michael@example.com",
+    "days_since_contact": 10,
+    "status": "almost due",
+    "tags": ["Work", "Tech"],
+    "bio": "A former colleague who shares an interest in technology.",
+    "goal": "Connect twice a month",
+    "next_due_date": "2026-12-14"
+  },
+  {
+    "id": 3,
+    "name": "Emily Davis",
+    "picture": "https://i.pravatar.cc/150?img=44",
+    "email": "emily@example.com",
+    "days_since_contact": 3,
+    "status": "on-track",
+    "tags": ["School", "Best Friend"],
+    "bio": "A childhood friend who always brings positive energy.",
+    "goal": "Talk every week",
+    "next_due_date": "2026-12-18"
+  },
+  {
+    "id": 4,
+    "name": "James Wilson",
+    "picture": "https://i.pravatar.cc/150?img=13",
+    "email": "james@example.com",
+    "days_since_contact": 22,
+    "status": "overdue",
+    "tags": ["University", "Travel"],
+    "bio": "A university friend who enjoys exploring new places.",
+    "goal": "Catch up every two weeks",
+    "next_due_date": "2026-12-08"
+  },
+  {
+    "id": 5,
+    "name": "Olivia Brown",
+    "picture": "https://i.pravatar.cc/150?img=49",
+    "email": "olivia@example.com",
+    "days_since_contact": 8,
+    "status": "almost due",
+    "tags": ["Family", "Close Friend"],
+    "bio": "A thoughtful friend who enjoys reading and coffee.",
+    "goal": "Check in every two weeks",
+    "next_due_date": "2026-12-13"
+  },
+  {
+    "id": 6,
+    "name": "Daniel Martinez",
+    "picture": "https://i.pravatar.cc/150?img=15",
+    "email": "daniel@example.com",
+    "days_since_contact": 2,
+    "status": "on-track",
+    "tags": ["Work", "Sports"],
+    "bio": "A friend from work who loves football and fitness.",
+    "goal": "Talk every week",
+    "next_due_date": "2026-12-20"
+  },
+  {
+    "id": 7,
+    "name": "Sophia Anderson",
+    "picture": "https://i.pravatar.cc/150?img=45",
+    "email": "sophia@example.com",
+    "days_since_contact": 25,
+    "status": "overdue",
+    "tags": ["School", "Art"],
+    "bio": "A creative friend who enjoys painting and music.",
+    "goal": "Connect every two weeks",
+    "next_due_date": "2026-12-07"
+  },
+  {
+    "id": 8,
+    "name": "William Taylor",
+    "picture": "https://i.pravatar.cc/150?img=14",
+    "email": "william@example.com",
+    "days_since_contact": 1,
+    "status": "on-track",
+    "tags": ["University", "Tech"],
+    "bio": "A university friend interested in software development.",
+    "goal": "Catch up every week",
+    "next_due_date": "2026-12-21"
+  }
+]
