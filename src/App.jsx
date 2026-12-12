@@ -12,7 +12,7 @@ import NotFound from "./pages/NotFound";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
     <ToastContainer position="top-right" autoClose={2500} />
       <Routes>
         <Route element={<MainLayout />}>
