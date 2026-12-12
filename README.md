@@ -1,7 +1,7 @@
 
 # KeenKeeper 💚
 
-### Keep Your Friendships Alive
+### Friends to keep close in your life
 
 KeenKeeper is a friendship management application built with React. It helps users maintain meaningful relationships by organizing friends, tracking interactions, setting friendship goals, and monitoring when it's time to reconnect.
 
