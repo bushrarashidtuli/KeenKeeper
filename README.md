@@ -7,7 +7,7 @@ KeenKeeper is a friendship management application built with React. It helps use
 
 ## 🚀 Live Demo
 
-[Visit KeenKeeper](YOUR_LIVE_DEPLOYMENT_LINK)
+[Visit KeenKeeper](https://bushrarashidtuli.github.io/)
 
 ## ✨ Features
 
